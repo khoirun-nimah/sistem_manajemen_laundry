@@ -34,3 +34,32 @@ LaundryManager() : jumlahData(0) {
     bool isPenuh() const { return jumlahData >= KAPASITAS_MAKS; }
     int getJumlahData() const { return jumlahData; }
     int getKapasitasMaks() const { return KAPASITAS_MAKS; }
+
+    int cariIndexPesanan(const std::string& nomorPesanan) const {
+        for (int i = 0; i < jumlahData; ++i) {
+            if (daftarPesanan[i] != nullptr &&
+                daftarPesanan[i]->getNomorPesanan() == nomorPesanan) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    bool cariPesanan(const std::string& nomorPesanan) const {
+        if (isKosong()) {
+            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
+            return false;
+        }
+
+        int idx = cariIndexPesanan(nomorPesanan);
+        if (idx == -1) {
+            std::cout << "[INFO] Pesanan dengan nomor '" << nomorPesanan
+                      << "' tidak ditemukan.\n";
+            return false;
+        }
+
+        std::cout << "\n==================== PESANAN DITEMUKAN ========================\n";
+        daftarPesanan[idx]->tampilkanRincian();
+        std::cout << "================================================================\n";
+        return true;
+    }
