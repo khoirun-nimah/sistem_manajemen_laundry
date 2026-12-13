@@ -103,3 +103,52 @@ LaundryManager() : jumlahData(0) {
             std::cout << "----------------------------------------------------------------\n";
         }
     }
+
+    bool ubahBeratPesanan(const std::string& nomorPesanan, double beratBaru) {
+        if (isKosong()) {
+            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
+            return false;
+        }
+
+        int idx = cariIndexPesanan(nomorPesanan);
+        if (idx == -1) {
+            std::cout << "[GAGAL] Pesanan dengan nomor '" << nomorPesanan
+                      << "' tidak ditemukan.\n";
+            return false;
+        }
+
+        try {
+            daftarPesanan[idx]->ubahBerat(beratBaru);
+            std::cout << "[BERHASIL] Berat pesanan '" << nomorPesanan
+                      << "' diperbarui dan tagihan dihitung ulang.\n";
+            daftarPesanan[idx]->tampilkanRincian();
+            return true;
+        } catch (const std::invalid_argument& e) {
+            std::cout << "[GAGAL] " << e.what() << "\n";
+            return false;
+        }
+    }
+
+    bool ubahStatusPesanan(const std::string& nomorPesanan, const std::string& statusBaru) {
+        if (isKosong()) {
+            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
+            return false;
+        }
+
+        int idx = cariIndexPesanan(nomorPesanan);
+        if (idx == -1) {
+            std::cout << "[GAGAL] Pesanan dengan nomor '" << nomorPesanan
+                      << "' tidak ditemukan.\n";
+            return false;
+        }
+
+        try {
+            daftarPesanan[idx]->ubahStatus(statusBaru);
+            std::cout << "[BERHASIL] Status pesanan '" << nomorPesanan
+                      << "' diubah menjadi '" << statusBaru << "'.\n";
+            return true;
+        } catch (const std::invalid_argument& e) {
+            std::cout << "[GAGAL] " << e.what() << "\n";
+            return false;
+        }
+    }
