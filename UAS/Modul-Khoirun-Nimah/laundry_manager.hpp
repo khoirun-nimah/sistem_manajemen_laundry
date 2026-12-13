@@ -173,3 +173,56 @@ LaundryManager() : jumlahData(0) {
             std::cout << "[INFO] Tidak ada pesanan dengan status '" << statusCari << "'.\n";
         }
     }
+
+    void tampilkanRekapitulasi() const {
+        if (isKosong()) {
+            std::cout << "[INFO] Belum ada data untuk direkapitulasi.\n";
+            return;
+        }
+
+        int jumlahReguler = 0;
+        int jumlahExpress = 0;
+        int jumlahAnggota = 0;
+        int totalBeratTagihan = 0;
+        int totalDiskon = 0;
+        int totalPendapatan = 0;
+        int transaksiTerbesar = daftarPesanan[0]->getTotalPembayaran();
+        std::string kodeTerbesar = daftarPesanan[0]->getNomorPesanan();
+
+        for (int i = 0; i < jumlahData; ++i) {
+            if (daftarPesanan[i]->getJenisLayanan() == "Reguler") {
+                ++jumlahReguler;
+            } else if (daftarPesanan[i]->getJenisLayanan() == "Express") {
+                ++jumlahExpress;
+            }
+
+            if (daftarPesanan[i]->isAnggota()) {
+                ++jumlahAnggota;
+            }
+
+            totalBeratTagihan += daftarPesanan[i]->getBeratTagihan();
+            totalDiskon += daftarPesanan[i]->getNominalDiskon();
+
+            int bayar = daftarPesanan[i]->getTotalPembayaran();
+            totalPendapatan += bayar;
+            if (bayar > transaksiTerbesar) {
+                transaksiTerbesar = bayar;
+                kodeTerbesar = daftarPesanan[i]->getNomorPesanan();
+            }
+        }
+
+        std::cout << "\n==================== REKAPITULASI LAUNDRY ======================\n";
+        std::cout << "Total Pesanan           : " << jumlahData << "\n";
+        std::cout << "  - Pesanan Reguler    : " << jumlahReguler << "\n";
+        std::cout << "  - Pesanan Express    : " << jumlahExpress << "\n";
+        std::cout << "Jumlah Pelanggan Anggota: " << jumlahAnggota << "\n";
+        std::cout << "Total Berat Tagihan     : " << totalBeratTagihan << " kg\n";
+        std::cout << "Total Diskon            : Rp" << totalDiskon << "\n";
+        std::cout << "Total Pendapatan        : Rp" << totalPendapatan << "\n";
+        std::cout << "Transaksi Terbesar      : Rp" << transaksiTerbesar
+                  << " (" << kodeTerbesar << ")\n";
+        std::cout << "================================================================\n";
+    }
+};
+
+#endif
