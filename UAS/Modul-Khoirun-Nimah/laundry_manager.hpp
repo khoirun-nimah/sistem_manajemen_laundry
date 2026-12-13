@@ -89,3 +89,17 @@ LaundryManager() : jumlahData(0) {
                   << "' berhasil ditambahkan.\n";
         return true;
     }
+
+    void tampilkanSemua() const {
+        if (isKosong()) {
+            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
+            return;
+        }
+
+        std::cout << "\n==================== DAFTAR SELURUH PESANAN ====================\n";
+        for (int i = 0; i < jumlahData; ++i) {
+            std::cout << "Urutan ke-" << (i + 1) << "\n";
+            daftarPesanan[i]->tampilkanRincian();
+            std::cout << "----------------------------------------------------------------\n";
+        }
+    }
