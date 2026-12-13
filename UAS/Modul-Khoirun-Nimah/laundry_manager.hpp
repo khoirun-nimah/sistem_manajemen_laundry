@@ -14,7 +14,7 @@ private:
     int jumlahData;
 
 public:
-LaundryManager() : jumlahData(0) {
+    LaundryManager() : jumlahData(0) {
         for (int i = 0; i < KAPASITAS_MAKS; ++i) {
             daftarPesanan[i] = nullptr;
         }
@@ -35,6 +35,7 @@ LaundryManager() : jumlahData(0) {
     int getJumlahData() const { return jumlahData; }
     int getKapasitasMaks() const { return KAPASITAS_MAKS; }
 
+    // Pencarian linear berdasarkan nomor pesanan unik
     int cariIndexPesanan(const std::string& nomorPesanan) const {
         for (int i = 0; i < jumlahData; ++i) {
             if (daftarPesanan[i] != nullptr &&
@@ -45,25 +46,7 @@ LaundryManager() : jumlahData(0) {
         return -1;
     }
 
-    bool cariPesanan(const std::string& nomorPesanan) const {
-        if (isKosong()) {
-            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
-            return false;
-        }
-
-        int idx = cariIndexPesanan(nomorPesanan);
-        if (idx == -1) {
-            std::cout << "[INFO] Pesanan dengan nomor '" << nomorPesanan
-                      << "' tidak ditemukan.\n";
-            return false;
-        }
-
-        std::cout << "\n==================== PESANAN DITEMUKAN ========================\n";
-        daftarPesanan[idx]->tampilkanRincian();
-        std::cout << "================================================================\n";
-        return true;
-    }
-
+    // 1. Tambah pesanan (validasi array penuh & nomor pesanan duplikat)
     bool tambahPesanan(LayananLaundry* pesananBaru) {
         if (pesananBaru == nullptr) {
             std::cout << "[GAGAL] Objek pesanan tidak valid.\n";
@@ -90,6 +73,7 @@ LaundryManager() : jumlahData(0) {
         return true;
     }
 
+    // 2. Tampilkan seluruh pesanan
     void tampilkanSemua() const {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
@@ -104,6 +88,27 @@ LaundryManager() : jumlahData(0) {
         }
     }
 
+    // 3. Cari pesanan berdasarkan nomor pesanan
+    bool cariPesanan(const std::string& nomorPesanan) const {
+        if (isKosong()) {
+            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
+            return false;
+        }
+
+        int idx = cariIndexPesanan(nomorPesanan);
+        if (idx == -1) {
+            std::cout << "[INFO] Pesanan dengan nomor '" << nomorPesanan
+                      << "' tidak ditemukan.\n";
+            return false;
+        }
+
+        std::cout << "\n==================== PESANAN DITEMUKAN ========================\n";
+        daftarPesanan[idx]->tampilkanRincian();
+        std::cout << "================================================================\n";
+        return true;
+    }
+
+    // 4a. Ubah berat cucian & hitung ulang tagihan
     bool ubahBeratPesanan(const std::string& nomorPesanan, double beratBaru) {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
@@ -129,6 +134,7 @@ LaundryManager() : jumlahData(0) {
         }
     }
 
+    // 4b. Ubah status pengerjaan pesanan
     bool ubahStatusPesanan(const std::string& nomorPesanan, const std::string& statusBaru) {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
@@ -153,6 +159,7 @@ LaundryManager() : jumlahData(0) {
         }
     }
 
+    // 5. Tampilkan pesanan berdasarkan status
     void tampilkanBerdasarkanStatus(const std::string& statusCari) const {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
@@ -174,6 +181,7 @@ LaundryManager() : jumlahData(0) {
         }
     }
 
+    // 6. Tampilkan rekapitulasi
     void tampilkanRekapitulasi() const {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data untuk direkapitulasi.\n";
