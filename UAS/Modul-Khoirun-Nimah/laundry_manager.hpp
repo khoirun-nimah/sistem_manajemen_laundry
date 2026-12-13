@@ -63,3 +63,29 @@ LaundryManager() : jumlahData(0) {
         std::cout << "================================================================\n";
         return true;
     }
+
+    bool tambahPesanan(LayananLaundry* pesananBaru) {
+        if (pesananBaru == nullptr) {
+            std::cout << "[GAGAL] Objek pesanan tidak valid.\n";
+            return false;
+        }
+        if (isPenuh()) {
+            std::cout << "[GAGAL] Kapasitas penyimpanan penuh (maksimal "
+                      << KAPASITAS_MAKS << " pesanan).\n";
+            delete pesananBaru;
+            return false;
+        }
+        if (cariIndexPesanan(pesananBaru->getNomorPesanan()) != -1) {
+            std::cout << "[GAGAL] Nomor pesanan '" << pesananBaru->getNomorPesanan()
+                      << "' sudah digunakan.\n";
+            delete pesananBaru;
+            return false;
+        }
+
+        pesananBaru->hitungTagihan();
+        daftarPesanan[jumlahData] = pesananBaru;
+        ++jumlahData;
+        std::cout << "[BERHASIL] Pesanan '" << pesananBaru->getNomorPesanan()
+                  << "' berhasil ditambahkan.\n";
+        return true;
+    }
