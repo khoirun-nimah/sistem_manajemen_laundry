@@ -35,7 +35,6 @@ public:
     int getJumlahData() const { return jumlahData; }
     int getKapasitasMaks() const { return KAPASITAS_MAKS; }
 
-    // Pencarian linear berdasarkan nomor pesanan unik
     int cariIndexPesanan(const std::string& nomorPesanan) const {
         for (int i = 0; i < jumlahData; ++i) {
             if (daftarPesanan[i] != nullptr &&
@@ -46,7 +45,25 @@ public:
         return -1;
     }
 
-    // 1. Tambah pesanan (validasi array penuh & nomor pesanan duplikat)
+    bool cariPesanan(const std::string& nomorPesanan) const {
+        if (isKosong()) {
+            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
+            return false;
+        }
+
+        int idx = cariIndexPesanan(nomorPesanan);
+        if (idx == -1) {
+            std::cout << "[INFO] Pesanan dengan nomor '" << nomorPesanan
+                      << "' tidak ditemukan.\n";
+            return false;
+        }
+
+        std::cout << "\n==================== PESANAN DITEMUKAN ========================\n";
+        daftarPesanan[idx]->tampilkanRincian();
+        std::cout << "================================================================\n";
+        return true;
+    }
+
     bool tambahPesanan(LayananLaundry* pesananBaru) {
         if (pesananBaru == nullptr) {
             std::cout << "[GAGAL] Objek pesanan tidak valid.\n";
@@ -73,7 +90,6 @@ public:
         return true;
     }
 
-    // 2. Tampilkan seluruh pesanan
     void tampilkanSemua() const {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
@@ -88,27 +104,6 @@ public:
         }
     }
 
-    // 3. Cari pesanan berdasarkan nomor pesanan
-    bool cariPesanan(const std::string& nomorPesanan) const {
-        if (isKosong()) {
-            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
-            return false;
-        }
-
-        int idx = cariIndexPesanan(nomorPesanan);
-        if (idx == -1) {
-            std::cout << "[INFO] Pesanan dengan nomor '" << nomorPesanan
-                      << "' tidak ditemukan.\n";
-            return false;
-        }
-
-        std::cout << "\n==================== PESANAN DITEMUKAN ========================\n";
-        daftarPesanan[idx]->tampilkanRincian();
-        std::cout << "================================================================\n";
-        return true;
-    }
-
-    // 4a. Ubah berat cucian & hitung ulang tagihan
     bool ubahBeratPesanan(const std::string& nomorPesanan, double beratBaru) {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
@@ -134,7 +129,6 @@ public:
         }
     }
 
-    // 4b. Ubah status pengerjaan pesanan
     bool ubahStatusPesanan(const std::string& nomorPesanan, const std::string& statusBaru) {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
@@ -159,7 +153,6 @@ public:
         }
     }
 
-    // 5. Tampilkan pesanan berdasarkan status
     void tampilkanBerdasarkanStatus(const std::string& statusCari) const {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
@@ -181,7 +174,14 @@ public:
         }
     }
 
-    // 6. Tampilkan rekapitulasi
+    int hitungUlangSemua() {
+        for (int i = 0; i < jumlahData; ++i) {
+            daftarPesanan[i]->hitungBeratTagihan();
+            daftarPesanan[i]->hitungTagihan();
+        }
+        return jumlahData;
+    }
+
     void tampilkanRekapitulasi() const {
         if (isKosong()) {
             std::cout << "[INFO] Belum ada data untuk direkapitulasi.\n";
@@ -193,6 +193,7 @@ public:
         int jumlahAnggota = 0;
         int totalBeratTagihan = 0;
         int totalDiskon = 0;
+        int totalAntar = 0;
         int totalPendapatan = 0;
         int transaksiTerbesar = daftarPesanan[0]->getTotalPembayaran();
         std::string kodeTerbesar = daftarPesanan[0]->getNomorPesanan();
@@ -210,6 +211,7 @@ public:
 
             totalBeratTagihan += daftarPesanan[i]->getBeratTagihan();
             totalDiskon += daftarPesanan[i]->getNominalDiskon();
+            totalAntar += daftarPesanan[i]->getBiayaAntar();
 
             int bayar = daftarPesanan[i]->getTotalPembayaran();
             totalPendapatan += bayar;
@@ -226,6 +228,7 @@ public:
         std::cout << "Jumlah Pelanggan Anggota: " << jumlahAnggota << "\n";
         std::cout << "Total Berat Tagihan     : " << totalBeratTagihan << " kg\n";
         std::cout << "Total Diskon            : Rp" << totalDiskon << "\n";
+        std::cout << "Total Biaya Antar       : Rp" << totalAntar << "\n";
         std::cout << "Total Pendapatan        : Rp" << totalPendapatan << "\n";
         std::cout << "Transaksi Terbesar      : Rp" << transaksiTerbesar
                   << " (" << kodeTerbesar << ")\n";
