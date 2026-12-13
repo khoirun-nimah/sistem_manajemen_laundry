@@ -152,3 +152,24 @@ LaundryManager() : jumlahData(0) {
             return false;
         }
     }
+
+    void tampilkanBerdasarkanStatus(const std::string& statusCari) const {
+        if (isKosong()) {
+            std::cout << "[INFO] Belum ada data pesanan yang tersimpan.\n";
+            return;
+        }
+
+        int jumlahCocok = 0;
+        std::cout << "\n============== PESANAN DENGAN STATUS: " << statusCari << " ==============\n";
+        for (int i = 0; i < jumlahData; ++i) {
+            if (daftarPesanan[i]->getStatusPesanan() == statusCari) {
+                daftarPesanan[i]->tampilkanRincian();
+                std::cout << "----------------------------------------------------------------\n";
+                ++jumlahCocok;
+            }
+        }
+
+        if (jumlahCocok == 0) {
+            std::cout << "[INFO] Tidak ada pesanan dengan status '" << statusCari << "'.\n";
+        }
+    }
