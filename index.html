@@ -21,6 +21,7 @@ nav p{font-size:.85rem;margin:0 0 1.2rem;color:#a9c3d0}
 nav h2{font-size:.95rem;font-weight:600;margin:1.1rem 0 .3rem;color:#fff}
 nav a{display:block;color:#bcd3de;text-decoration:none;font-size:.9rem;padding:.2rem .6rem;border-left:2px solid #2d4a63;margin-left:.2rem}
 nav a:hover,nav a:focus-visible{color:#fff;border-left-color:#7fd1ee;outline:none}
+nav .links{margin:0 0 .6rem}nav .links a{border-left-color:#7fd1ee;font-weight:600;color:#fff}
 nav a.on{color:#fff;border-left-color:#7fd1ee;background:#1a3550}
 main{padding:2rem clamp(1rem,4vw,3.5rem);max-width:980px;width:100%}
 #doc{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.5rem clamp(1rem,3vw,2.5rem);overflow-wrap:break-word}
@@ -47,6 +48,10 @@ main{padding:2rem clamp(1rem,4vw,3.5rem);max-width:980px;width:100%}
 <nav aria-label="Navigasi dokumentasi">
   <h1>Sistem Laundry (UTS dan UAS)</h1>
   <p>Alpro SSI1144 · Universitas Ma Chung</p>
+  <div class="links">
+    <a href="UAS/Laporan_Akhir_UAS_Laundry.pdf" target="_blank" rel="noopener">Unduh laporan akhir UAS (PDF)</a>
+    <a href="https://github.com/khoirun-nimah/sistem_manajemen_laundry" target="_blank" rel="noopener">Repository GitHub</a>
+  </div>
   <div id="menu"></div>
 </nav>
 <main><article id="doc">Memuat dokumen...</article></main>
@@ -77,7 +82,8 @@ const MENU = [
     ["Penggunaan AI (UAS)","UAS/dokumentasi/09_penggunaan_ai.md"],
     ["Release dan cara menjalankan","UAS/dokumentasi/10_release.md"]]],
   ["UAS - Modul Anggota", [
-    ["Anggota pertama: class parent/child","UAS/README.md"],
+    ["Anggota pertama (Nur): parent/child class","UAS/README.md"],
+    ["Anggota kedua (Khoirun): manager, array, menu","UAS/Modul-Khoirun-Nimah/README.md"],
     ["Source dan penjelasan class","UAS/source_code_dan_penjelasan.md"],
     ["Pseudocode perhitungan","UAS/pseudocode.md"],
     ["Flowchart perhitungan","UAS/flowchart.md"],

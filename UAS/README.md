@@ -34,7 +34,8 @@ Modul ini tidak mengambil alih `LaundryManager`, menu, pencarian, array transaks
 ## Build dan Jalankan Tes
 
 ```bash
-make test
+make test-class    # hanya pengujian class parent/child
+make test          # class, manager, dan 21 skenario aplikasi
 make clean
 ```
 
