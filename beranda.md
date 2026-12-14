@@ -26,6 +26,8 @@ Pada UAS program UTS dikembangkan menjadi aplikasi berbasis menu dengan **array 
 | Nur Adyatma Pratama (322610016), anggota pertama | Parent/child class, perhitungan, percabangan, validasi, pengujian class |
 | Khoirun Ni'mah (322610007), anggota kedua | Class pengelola, array of objects, menu, pencarian, ubah data, rekapitulasi, pengujian integrasi |
 
+**Perubahan peran UTS ke UAS:** pada UTS Khoirun Ni'mah adalah anggota pertama (Modul A, perhitungan tagihan) dan Nur Adyatma Pratama anggota kedua (Modul B, rekapitulasi). Pada UAS urutannya bergantian: Nur menjadi anggota pertama (parent/child class) dan Khoirun menjadi anggota kedua (class pengelola, array, menu).
+
 ## Tautan
 
 - Repository GitHub: https://github.com/khoirun-nimah/sistem_manajemen_laundry
