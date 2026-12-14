@@ -1,4 +1,4 @@
-# Proyek UTS Algoritma dan Pengantar Pemrograman (SSI1144)
+# Proyek UTS dan UAS Algoritma dan Pengantar Pemrograman (SSI1144)
 **Program Studi Sistem Informasi, Fakultas Teknologi dan Desain, Universitas Ma Chung**
 
 ## Identitas Proyek
@@ -6,8 +6,8 @@
 - **Mata kuliah:** Algoritma dan Pengantar Pemrograman (SSI1144)
 - **Studi kasus 02:** Sistem Perhitungan Biaya Laundry
 - **Bahasa:** C++ (konsol)
-- **Repository:** https://github.com/khoirun-nimah/laundry-utsalpro.git
-- **GitHub Pages:** https://khoirun-nimah.github.io/laundry-utsalpro/
+- **Repository:** https://github.com/khoirun-nimah/sistem_manajemen_laundry.git
+- **GitHub Pages:** https://khoirun-nimah.github.io/sistem_manajemen_laundry/
 
 | No | Nama | NIM | Tanggung jawab utama |
 |:-:|---|:-:|---|
@@ -59,8 +59,8 @@ laundry_alpro/
 Butuh compiler C++ (g++/MinGW/Clang).
 
 ```bash
-git clone https://github.com/khoirun-nimah/laundry-utsalpro.git
-cd laundry_utsalpro/Integrasi
+git clone https://github.com/khoirun-nimah/sistem_manajemen_laundry.git
+cd sistem_manajemen_laundry/Integrasi
 g++ program_terintegrasi.cpp -o program_terintegrasi
 ./program_terintegrasi          # Windows: program_terintegrasi.exe
 ```
@@ -90,3 +90,23 @@ Program menolak nama kosong, berat bukan angka / nol / negatif / lebih dari 100 
 ## Hasil Pengujian
 
 12 skenario diuji pada Modul A, Modul B, dan program terintegrasi: **semuanya berhasil**. Detail ada di `hasil_eksekusi_dan_pengujian.md` pada tiap folder.
+
+
+---
+
+# Proyek UAS: Sistem Manajemen Laundry Versi 2.0
+
+Pengembangan program UTS menjadi aplikasi berbasis menu dengan array of objects, class, dan inheritance. Kode berada di folder `UAS/`.
+
+| Anggota | Tanggung jawab utama UAS |
+|---|---|
+| Nur Adyatma Pratama (322610016), anggota pertama | `LayananLaundry` (parent), `LaundryReguler`, `LaundryExpress` (child), perhitungan, validasi, pengujian class |
+| Khoirun Ni'mah (322610007), anggota kedua | `LaundryManager`, array of objects, menu, pencarian, ubah data, rekapitulasi, pengujian integrasi |
+
+```bash
+cd UAS
+g++ -std=c++17 laundry_app.cpp -o laundry_app && ./laundry_app    # atau: make run
+make test                                                        # class, manager, 21 skenario aplikasi
+```
+
+Dokumentasi lengkap: `UAS/dokumentasi/`, laporan akhir: `UAS/Laporan_Akhir_UAS_Laundry.pdf`, panduan menyelesaikan bagian Git: `UAS/PANDUAN_PENYELESAIAN.md`.

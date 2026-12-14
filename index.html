@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sistem Perhitungan Biaya Laundry | UTS Alpro SSI1144</title>
+<title>Sistem Manajemen Laundry | UTS dan UAS Alpro SSI1144</title>
 <meta name="description" content="Dokumentasi proyek UTS Algoritma dan Pengantar Pemrograman, Studi Kasus 02: Sistem Perhitungan Biaya Laundry.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,8 +45,8 @@ main{padding:2rem clamp(1rem,4vw,3.5rem);max-width:980px;width:100%}
 </head>
 <body>
 <nav aria-label="Navigasi dokumentasi">
-  <h1>Sistem Perhitungan Biaya Laundry</h1>
-  <p>UTS Alpro SSI1144 · Universitas Ma Chung</p>
+  <h1>Sistem Laundry (UTS dan UAS)</h1>
+  <p>Alpro SSI1144 · Universitas Ma Chung</p>
   <div id="menu"></div>
 </nav>
 <main><article id="doc">Memuat dokumen...</article></main>
@@ -64,12 +64,24 @@ const MENU = [
     ["Proses integrasi","Integrasi/proses_integrasi.md"],["Pseudocode","Integrasi/pseudocode.md"],["Flowchart","Integrasi/flowchart.md"],
     ["Source code final","Integrasi/source_code_dan_penjelasan.md"],["Hasil eksekusi, pengujian, trace table","Integrasi/hasil_eksekusi_dan_pengujian.md"],
     ["Daftar kesalahan dan perbaikan","Integrasi/daftar_kesalahan_dan_perbaikan.md"]]],
-  ["UAS - Anggota Pertama (Nur Adyatma Pratama)", [
-    ["Modul class dan tanggung jawab","UAS/Modul-Nur-Adyatma/README.md"],
-    ["Source dan penjelasan class laundry","UAS/Modul-Nur-Adyatma/source_code_dan_penjelasan.md"],
-    ["Pseudocode perhitungan","UAS/Modul-Nur-Adyatma/pseudocode.md"],
-    ["Flowchart perhitungan","UAS/Modul-Nur-Adyatma/flowchart.md"],
-    ["Pengujian class","UAS/Modul-Nur-Adyatma/hasil_uji_class.md"]]],
+  ["UAS v2.0 - Sistem Manajemen Laundry", [
+    ["Perbandingan UTS-UAS dan evaluasi","UAS/dokumentasi/01_perbandingan_uts_uas.md"],
+    ["Analisis kebutuhan","UAS/dokumentasi/02_analisis_kebutuhan.md"],
+    ["Class diagram","UAS/dokumentasi/03_class_diagram.md"],
+    ["Implementasi array of objects","UAS/dokumentasi/04_implementasi_array.md"],
+    ["Implementasi OOP","UAS/dokumentasi/05_implementasi_oop.md"],
+    ["Flowchart dan pseudocode aplikasi","UAS/dokumentasi/flowchart_aplikasi.md"],
+    ["Fitur aplikasi","UAS/dokumentasi/06_fitur_aplikasi.md"],
+    ["Pengujian","UAS/dokumentasi/07_pengujian.md"],
+    ["Kontribusi dan Git","UAS/dokumentasi/08_kontribusi.md"],
+    ["Penggunaan AI (UAS)","UAS/dokumentasi/09_penggunaan_ai.md"],
+    ["Release dan cara menjalankan","UAS/dokumentasi/10_release.md"]]],
+  ["UAS - Modul Anggota", [
+    ["Anggota pertama: class parent/child","UAS/README.md"],
+    ["Source dan penjelasan class","UAS/source_code_dan_penjelasan.md"],
+    ["Pseudocode perhitungan","UAS/pseudocode.md"],
+    ["Flowchart perhitungan","UAS/flowchart.md"],
+    ["Pengujian class","UAS/hasil_uji_class.md"]]],
   ["Refleksi", [["Refleksi kelompok","Refleksi/refleksi.md"]]],
   ["Pernyataan Penggunaan AI", [["Pernyataan penggunaan AI","Refleksi/pernyataan_penggunaan_ai.md"]]]
 ];
@@ -92,7 +104,7 @@ async function load() {
     doc.querySelectorAll('img').forEach(i => { const s = i.getAttribute('src'); if (!/^(https?:|\/|data:)/.test(s)) i.src = dir + s; });
     doc.querySelectorAll('table').forEach(t => { const w = document.createElement('div'); w.className = 'tw'; t.replaceWith(w); w.appendChild(t); });
     await mermaid.run({nodes: doc.querySelectorAll('pre.mermaid')});
-    document.title = (doc.querySelector('h1') ? doc.querySelector('h1').textContent + ' | ' : '') + 'Biaya Laundry UTS Alpro';
+    document.title = (doc.querySelector('h1') ? doc.querySelector('h1').textContent + ' | ' : '') + 'Laundry Alpro SSI1144';
   } catch (e) {
     doc.innerHTML = '<h1>Dokumen tidak ditemukan</h1><p>Berkas <code>' + path + '</code> tidak bisa dimuat. Buka halaman ini lewat GitHub Pages (bukan langsung dari berkas lokal), lalu pilih dokumen dari menu.</p>';
   }

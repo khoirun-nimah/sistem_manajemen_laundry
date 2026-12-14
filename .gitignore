@@ -4,3 +4,9 @@
 .vscode/
 .idea/
 .DS_Store
+
+# binary hasil build UAS
+UAS/laundry_app
+UAS/uji_layanan
+UAS/uji_manager
+__pycache__/
