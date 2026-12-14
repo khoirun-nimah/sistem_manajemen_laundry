@@ -12,7 +12,7 @@
 
 ## Kontribusi Anggota
 
-- **Nur Adyatma Pratama (322610007)**: Modul A, analisis masalah, dan pemeriksaan Modul B.
+- **Khoirun Ni'mah (322610007)**: Modul A, analisis masalah, dan pemeriksaan Modul B.
 - **Nur Adyatma Pratama (322610016)**: Modul B, rekapitulasi tanpa array, dan pemeriksaan Modul A.
 - Bukti kontribusi: riwayat commit dan halaman Contributors di GitHub.
 
