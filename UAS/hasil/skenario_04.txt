@@ -1,0 +1,88 @@
+SKENARIO 4: Array kosong
+Masukan : Tanpa data awal: menu 2, 3, 4, 5, 6
+Harapan : Setiap menu menampilkan pesan data belum tersedia
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : 
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): [INFO] Belum ada data pesanan yang tersimpan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- CARI PESANAN ---
+[INFO] Belum ada data pesanan yang tersimpan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- UBAH DATA PESANAN ---
+[INFO] Belum ada data pesanan yang tersimpan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- PROSES / HITUNG DATA ---
+[INFO] Belum ada data pesanan yang tersimpan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): [INFO] Belum ada data untuk direkapitulasi.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

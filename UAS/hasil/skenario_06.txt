@@ -1,0 +1,58 @@
+SKENARIO 6: Cari data tersedia
+Masukan : Menu 3, nomor ORD-002
+Harapan : Pesanan Sari ditemukan; total Rp70700
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : [BERHASIL] Pesanan 'ORD-001' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-002' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-003' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-004' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-005' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-006' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-007' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-008' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-009' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-010' berhasil ditambahkan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- CARI PESANAN ---
+Nomor pesanan yang dicari          : 
+==================== PESANAN DITEMUKAN ========================
+Nomor pesanan      : ORD-002
+Pelanggan          : Sari (Anggota)
+Layanan            : Express @ Rp11000/kg
+Berat input        : 6.0 kg
+Berat tagihan      : 6 kg
+Biaya layanan      : Rp66000
+Diskon             : Rp3300 (5%)
+Biaya antar        : Rp8000
+TOTAL BAYAR        : Rp70700
+Status pesanan     : Diproses
+================================================================
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

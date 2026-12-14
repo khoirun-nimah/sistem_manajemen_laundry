@@ -1,0 +1,48 @@
+SKENARIO 1: Tambah data normal
+Masukan : Reguler, Budi, 4,2 kg, anggota, antar
+Harapan : Berhasil; berat tagihan 5 kg, diskon Rp1750, total Rp41250
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : 
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'ORD-100' berhasil ditambahkan.
+Nomor pesanan      : ORD-100
+Pelanggan          : Budi (Anggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 4.2 kg
+Berat tagihan      : 5 kg
+Biaya layanan      : Rp35000
+Diskon             : Rp1750 (5%)
+Biaya antar        : Rp8000
+TOTAL BAYAR        : Rp41250
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

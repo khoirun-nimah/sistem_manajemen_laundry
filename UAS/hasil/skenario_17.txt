@@ -1,0 +1,58 @@
+SKENARIO 17: Batas diskon anggota tepat 5 kg
+Masukan : ORD-008: Express 5 kg anggota
+Harapan : Diskon 5% Rp2750, total Rp52250
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : [BERHASIL] Pesanan 'ORD-001' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-002' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-003' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-004' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-005' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-006' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-007' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-008' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-009' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-010' berhasil ditambahkan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- CARI PESANAN ---
+Nomor pesanan yang dicari          : 
+==================== PESANAN DITEMUKAN ========================
+Nomor pesanan      : ORD-008
+Pelanggan          : Tono (Anggota)
+Layanan            : Express @ Rp11000/kg
+Berat input        : 5.0 kg
+Berat tagihan      : 5 kg
+Biaya layanan      : Rp55000
+Diskon             : Rp2750 (5%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp52250
+Status pesanan     : Menunggu
+================================================================
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

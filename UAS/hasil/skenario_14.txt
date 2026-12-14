@@ -1,0 +1,55 @@
+SKENARIO 14: Rekapitulasi beberapa object
+Masukan : 10 data contoh, menu 6
+Harapan : 10 pesanan (5 reguler/5 express), pendapatan Rp578600, terbesar Rp106700 (ORD-006)
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : [BERHASIL] Pesanan 'ORD-001' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-002' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-003' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-004' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-005' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-006' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-007' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-008' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-009' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-010' berhasil ditambahkan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+==================== REKAPITULASI LAUNDRY ======================
+Total Pesanan           : 10
+  - Pesanan Reguler    : 5
+  - Pesanan Express    : 5
+Jumlah Pelanggan Anggota: 4
+Total Berat Tagihan     : 64 kg
+Total Diskon            : Rp17400
+Total Biaya Antar       : Rp40000
+Total Pendapatan        : Rp578600
+Transaksi Terbesar      : Rp106700 (ORD-006)
+================================================================
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

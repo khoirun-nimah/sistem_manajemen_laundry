@@ -1,0 +1,62 @@
+SKENARIO 2: Kode duplikat
+Masukan : ORD-100 ditambahkan dua kali
+Harapan : Penambahan kedua ditolak: nomor sudah digunakan
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : 
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'ORD-100' berhasil ditambahkan.
+Nomor pesanan      : ORD-100
+Pelanggan          : Budi (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 4.0 kg
+Berat tagihan      : 4 kg
+Biaya layanan      : Rp28000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp28000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : [GAGAL] Nomor pesanan 'ORD-100' sudah digunakan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

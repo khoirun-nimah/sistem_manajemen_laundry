@@ -1,0 +1,58 @@
+SKENARIO 12: Perhitungan child class pertama (Reguler)
+Masukan : ORD-003: Reguler 9,1 kg nonanggota tanpa antar
+Harapan : 10 kg, diskon 3% Rp2100, total Rp67900
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : [BERHASIL] Pesanan 'ORD-001' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-002' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-003' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-004' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-005' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-006' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-007' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-008' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-009' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-010' berhasil ditambahkan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- CARI PESANAN ---
+Nomor pesanan yang dicari          : 
+==================== PESANAN DITEMUKAN ========================
+Nomor pesanan      : ORD-003
+Pelanggan          : Andi (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 9.1 kg
+Berat tagihan      : 10 kg
+Biaya layanan      : Rp70000
+Diskon             : Rp2100 (3%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp67900
+Status pesanan     : Selesai
+================================================================
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

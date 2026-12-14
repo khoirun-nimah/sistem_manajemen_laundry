@@ -1,0 +1,165 @@
+SKENARIO 5: Tampilkan array berisi data
+Masukan : Muat 10 data contoh, menu 2
+Harapan : Menampilkan urutan ke-1 sampai ke-10
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : [BERHASIL] Pesanan 'ORD-001' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-002' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-003' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-004' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-005' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-006' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-007' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-008' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-009' berhasil ditambahkan.
+[BERHASIL] Pesanan 'ORD-010' berhasil ditambahkan.
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+==================== DAFTAR SELURUH PESANAN ====================
+Urutan ke-1
+Nomor pesanan      : ORD-001
+Pelanggan          : Budi (Anggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 4.2 kg
+Berat tagihan      : 5 kg
+Biaya layanan      : Rp35000
+Diskon             : Rp1750 (5%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp33250
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-2
+Nomor pesanan      : ORD-002
+Pelanggan          : Sari (Anggota)
+Layanan            : Express @ Rp11000/kg
+Berat input        : 6.0 kg
+Berat tagihan      : 6 kg
+Biaya layanan      : Rp66000
+Diskon             : Rp3300 (5%)
+Biaya antar        : Rp8000
+TOTAL BAYAR        : Rp70700
+Status pesanan     : Diproses
+----------------------------------------------------------------
+Urutan ke-3
+Nomor pesanan      : ORD-003
+Pelanggan          : Andi (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 9.1 kg
+Berat tagihan      : 10 kg
+Biaya layanan      : Rp70000
+Diskon             : Rp2100 (3%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp67900
+Status pesanan     : Selesai
+----------------------------------------------------------------
+Urutan ke-4
+Nomor pesanan      : ORD-004
+Pelanggan          : Dewi (Nonanggota)
+Layanan            : Express @ Rp11000/kg
+Berat input        : 1.5 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp22000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp8000
+TOTAL BAYAR        : Rp30000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-5
+Nomor pesanan      : ORD-005
+Pelanggan          : Rina (Anggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 12.0 kg
+Berat tagihan      : 12 kg
+Biaya layanan      : Rp84000
+Diskon             : Rp4200 (5%)
+Biaya antar        : Rp8000
+TOTAL BAYAR        : Rp87800
+Status pesanan     : Diambil
+----------------------------------------------------------------
+Urutan ke-6
+Nomor pesanan      : ORD-006
+Pelanggan          : Joko (Nonanggota)
+Layanan            : Express @ Rp11000/kg
+Berat input        : 10.0 kg
+Berat tagihan      : 10 kg
+Biaya layanan      : Rp110000
+Diskon             : Rp3300 (3%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp106700
+Status pesanan     : Diproses
+----------------------------------------------------------------
+Urutan ke-7
+Nomor pesanan      : ORD-007
+Pelanggan          : Maya (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 0.5 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp8000
+TOTAL BAYAR        : Rp22000
+Status pesanan     : Selesai
+----------------------------------------------------------------
+Urutan ke-8
+Nomor pesanan      : ORD-008
+Pelanggan          : Tono (Anggota)
+Layanan            : Express @ Rp11000/kg
+Berat input        : 5.0 kg
+Berat tagihan      : 5 kg
+Biaya layanan      : Rp55000
+Diskon             : Rp2750 (5%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp52250
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-9
+Nomor pesanan      : ORD-009
+Pelanggan          : Lina (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 8.0 kg
+Berat tagihan      : 8 kg
+Biaya layanan      : Rp56000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp56000
+Status pesanan     : Diproses
+----------------------------------------------------------------
+Urutan ke-10
+Nomor pesanan      : ORD-010
+Pelanggan          : Heru (Nonanggota)
+Layanan            : Express @ Rp11000/kg
+Berat input        : 3.3 kg
+Berat tagihan      : 4 kg
+Biaya layanan      : Rp44000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp8000
+TOTAL BAYAR        : Rp52000
+Status pesanan     : Selesai
+----------------------------------------------------------------
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

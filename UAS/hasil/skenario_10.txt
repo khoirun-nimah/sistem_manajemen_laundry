@@ -1,0 +1,52 @@
+SKENARIO 10: Input negatif, nol, huruf, dan terlalu besar
+Masukan : Berat -3, 0, abc, 150, lalu 3
+Harapan : Empat input pertama ditolak; berat 3 diterima
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : 
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   [!] Berat harus lebih dari 0 kg (nilai nol/negatif ditolak).
+Berat cucian (kg)                  :   [!] Berat harus lebih dari 0 kg (nilai nol/negatif ditolak).
+Berat cucian (kg)                  :   [!] Berat harus berupa angka.
+Berat cucian (kg)                  :   [!] Berat melebihi kapasitas maksimum 100 kg.
+Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'ORD-200' berhasil ditambahkan.
+Nomor pesanan      : ORD-200
+Pelanggan          : Dewi (Nonanggota)
+Layanan            : Express @ Rp11000/kg
+Berat input        : 3.0 kg
+Berat tagihan      : 3 kg
+Biaya layanan      : Rp33000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp33000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

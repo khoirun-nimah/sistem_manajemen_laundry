@@ -1,0 +1,1949 @@
+SKENARIO 3: Array penuh
+Masukan : Tambah 50 pesanan lalu coba pesanan ke-51
+Harapan : Pesanan ke-51 ditolak: kapasitas penuh (maksimal 50)
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : 
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-01' berhasil ditambahkan.
+Nomor pesanan      : P-01
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-02' berhasil ditambahkan.
+Nomor pesanan      : P-02
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-03' berhasil ditambahkan.
+Nomor pesanan      : P-03
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-04' berhasil ditambahkan.
+Nomor pesanan      : P-04
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-05' berhasil ditambahkan.
+Nomor pesanan      : P-05
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-06' berhasil ditambahkan.
+Nomor pesanan      : P-06
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-07' berhasil ditambahkan.
+Nomor pesanan      : P-07
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-08' berhasil ditambahkan.
+Nomor pesanan      : P-08
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-09' berhasil ditambahkan.
+Nomor pesanan      : P-09
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-10' berhasil ditambahkan.
+Nomor pesanan      : P-10
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-11' berhasil ditambahkan.
+Nomor pesanan      : P-11
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-12' berhasil ditambahkan.
+Nomor pesanan      : P-12
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-13' berhasil ditambahkan.
+Nomor pesanan      : P-13
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-14' berhasil ditambahkan.
+Nomor pesanan      : P-14
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-15' berhasil ditambahkan.
+Nomor pesanan      : P-15
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-16' berhasil ditambahkan.
+Nomor pesanan      : P-16
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-17' berhasil ditambahkan.
+Nomor pesanan      : P-17
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-18' berhasil ditambahkan.
+Nomor pesanan      : P-18
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-19' berhasil ditambahkan.
+Nomor pesanan      : P-19
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-20' berhasil ditambahkan.
+Nomor pesanan      : P-20
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-21' berhasil ditambahkan.
+Nomor pesanan      : P-21
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-22' berhasil ditambahkan.
+Nomor pesanan      : P-22
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-23' berhasil ditambahkan.
+Nomor pesanan      : P-23
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-24' berhasil ditambahkan.
+Nomor pesanan      : P-24
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-25' berhasil ditambahkan.
+Nomor pesanan      : P-25
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-26' berhasil ditambahkan.
+Nomor pesanan      : P-26
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-27' berhasil ditambahkan.
+Nomor pesanan      : P-27
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-28' berhasil ditambahkan.
+Nomor pesanan      : P-28
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-29' berhasil ditambahkan.
+Nomor pesanan      : P-29
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-30' berhasil ditambahkan.
+Nomor pesanan      : P-30
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-31' berhasil ditambahkan.
+Nomor pesanan      : P-31
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-32' berhasil ditambahkan.
+Nomor pesanan      : P-32
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-33' berhasil ditambahkan.
+Nomor pesanan      : P-33
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-34' berhasil ditambahkan.
+Nomor pesanan      : P-34
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-35' berhasil ditambahkan.
+Nomor pesanan      : P-35
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-36' berhasil ditambahkan.
+Nomor pesanan      : P-36
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-37' berhasil ditambahkan.
+Nomor pesanan      : P-37
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-38' berhasil ditambahkan.
+Nomor pesanan      : P-38
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-39' berhasil ditambahkan.
+Nomor pesanan      : P-39
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-40' berhasil ditambahkan.
+Nomor pesanan      : P-40
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-41' berhasil ditambahkan.
+Nomor pesanan      : P-41
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-42' berhasil ditambahkan.
+Nomor pesanan      : P-42
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-43' berhasil ditambahkan.
+Nomor pesanan      : P-43
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-44' berhasil ditambahkan.
+Nomor pesanan      : P-44
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-45' berhasil ditambahkan.
+Nomor pesanan      : P-45
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-46' berhasil ditambahkan.
+Nomor pesanan      : P-46
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-47' berhasil ditambahkan.
+Nomor pesanan      : P-47
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-48' berhasil ditambahkan.
+Nomor pesanan      : P-48
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-49' berhasil ditambahkan.
+Nomor pesanan      : P-49
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : [BERHASIL] Pesanan 'P-50' berhasil ditambahkan.
+Nomor pesanan      : P-50
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+[GAGAL] Kapasitas penyimpanan penuh (maksimal 50 pesanan).
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+==================== DAFTAR SELURUH PESANAN ====================
+Urutan ke-1
+Nomor pesanan      : P-01
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-2
+Nomor pesanan      : P-02
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-3
+Nomor pesanan      : P-03
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-4
+Nomor pesanan      : P-04
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-5
+Nomor pesanan      : P-05
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-6
+Nomor pesanan      : P-06
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-7
+Nomor pesanan      : P-07
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-8
+Nomor pesanan      : P-08
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-9
+Nomor pesanan      : P-09
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-10
+Nomor pesanan      : P-10
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-11
+Nomor pesanan      : P-11
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-12
+Nomor pesanan      : P-12
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-13
+Nomor pesanan      : P-13
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-14
+Nomor pesanan      : P-14
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-15
+Nomor pesanan      : P-15
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-16
+Nomor pesanan      : P-16
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-17
+Nomor pesanan      : P-17
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-18
+Nomor pesanan      : P-18
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-19
+Nomor pesanan      : P-19
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-20
+Nomor pesanan      : P-20
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-21
+Nomor pesanan      : P-21
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-22
+Nomor pesanan      : P-22
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-23
+Nomor pesanan      : P-23
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-24
+Nomor pesanan      : P-24
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-25
+Nomor pesanan      : P-25
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-26
+Nomor pesanan      : P-26
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-27
+Nomor pesanan      : P-27
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-28
+Nomor pesanan      : P-28
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-29
+Nomor pesanan      : P-29
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-30
+Nomor pesanan      : P-30
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-31
+Nomor pesanan      : P-31
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-32
+Nomor pesanan      : P-32
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-33
+Nomor pesanan      : P-33
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-34
+Nomor pesanan      : P-34
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-35
+Nomor pesanan      : P-35
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-36
+Nomor pesanan      : P-36
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-37
+Nomor pesanan      : P-37
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-38
+Nomor pesanan      : P-38
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-39
+Nomor pesanan      : P-39
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-40
+Nomor pesanan      : P-40
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-41
+Nomor pesanan      : P-41
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-42
+Nomor pesanan      : P-42
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-43
+Nomor pesanan      : P-43
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-44
+Nomor pesanan      : P-44
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-45
+Nomor pesanan      : P-45
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-46
+Nomor pesanan      : P-46
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-47
+Nomor pesanan      : P-47
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-48
+Nomor pesanan      : P-48
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-49
+Nomor pesanan      : P-49
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+Urutan ke-50
+Nomor pesanan      : P-50
+Pelanggan          : Pelanggan (Nonanggota)
+Layanan            : Reguler @ Rp7000/kg
+Berat input        : 2.0 kg
+Berat tagihan      : 2 kg
+Biaya layanan      : Rp14000
+Diskon             : Rp0 (0%)
+Biaya antar        : Rp0
+TOTAL BAYAR        : Rp14000
+Status pesanan     : Menunggu
+----------------------------------------------------------------
+
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+Terima kasih. Program selesai.
+(Data tidak disimpan setelah program ditutup.)

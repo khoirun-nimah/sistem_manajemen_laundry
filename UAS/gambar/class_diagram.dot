@@ -1,0 +1,17 @@
+digraph G {
+  graph [rankdir=TB, nodesep=0.5, ranksep=0.7, fontname="DejaVu Sans", bgcolor="white", pad=0.3];
+  node  [shape=record, fontname="DejaVu Sans Mono", fontsize=10, style=filled, fillcolor="#f4f9fb", color="#10243a"];
+  edge  [fontname="DejaVu Sans", fontsize=10, color="#10243a"];
+
+  Manager [fillcolor="#fff7e0", label="{LaundryManager|- KAPASITAS_MAKS : int = 50\l- daftarPesanan[50] : LayananLaundry*\l- jumlahData : int\l|+ isKosong() : bool\l+ isPenuh() : bool\l+ cariIndexPesanan(nomor) : int\l+ cariPesanan(nomor) : bool\l+ tambahPesanan(pesanan) : bool\l+ tampilkanSemua() : void\l+ ubahBeratPesanan(nomor, berat) : bool\l+ ubahStatusPesanan(nomor, status) : bool\l+ tampilkanBerdasarkanStatus(status) : void\l+ hitungUlangSemua() : int\l+ tampilkanRekapitulasi() : void\l}"];
+
+  Parent [label="{«abstract» LayananLaundry|# nomorPesanan : string\l# namaPelanggan : string\l# beratInput : double\l# beratTagihan : int\l# statusAnggota : bool\l# layananAntar : bool\l# statusPesanan : string\l# persenDiskon : int\l# nominalDiskon : int\l# biayaAntar : int\l# totalPembayaran : int\l|+ LayananLaundry(nomor, nama, berat, anggota, antar, status)\l+ get...() : getter semua atribut\l+ ubahBerat(beratBaru) : void\l+ ubahStatus(statusBaru) : void\l+ hitungBeratTagihan() : void\l+ hitungBiayaLayanan() : int\l+ hitungTagihan() : void\l+ tampilkanRincian(out) : void\l+ getJenisLayanan() : string \{abstract\}\l+ getTarifPerKg() : int \{abstract\}\l# validasiIdentitas(), validasiBerat(), validasiStatus()\l# hitungPersenDiskon() : int\l}"];
+
+  Reg [label="{LaundryReguler||+ LaundryReguler(nomor, nama, berat, anggota, antar, status)\l+ getJenisLayanan() : string «override»\l+ getTarifPerKg() : int «override» = 7000\l}"];
+  Exp [label="{LaundryExpress||+ LaundryExpress(nomor, nama, berat, anggota, antar, status)\l+ getJenisLayanan() : string «override»\l+ getTarifPerKg() : int «override» = 11000\l}"];
+
+  Manager -> Parent [dir=back, label="  mengelola 0..50 object\n  (array of pointer)", arrowtail=odiamond, arrowhead=none];
+  Parent -> Reg [dir=back, arrowtail=empty, arrowhead=none, label="  inheritance"];
+  Parent -> Exp [dir=back, arrowtail=empty, arrowhead=none];
+  {rank=same; Reg; Exp}
+}

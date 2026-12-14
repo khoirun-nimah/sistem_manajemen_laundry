@@ -1,0 +1,24 @@
+SKENARIO 21: Input berakhir mendadak (EOF)
+Masukan : Input dihentikan di tengah proses tambah data
+Harapan : Program berhenti normal tanpa crash
+Status  : Berhasil
+------------------------------------------------------------
+==================================================
+   SISTEM MANAJEMEN LAUNDRY VERSI 2.0
+==================================================
+Muat 10 data contoh untuk demonstrasi? (y/t) : 
+==================== MENU UTAMA ====================
+1. Tambahkan Data
+2. Tampilkan Seluruh Data
+3. Cari Data
+4. Ubah Data
+5. Proses atau Hitung Data
+6. Tampilkan Rekapitulasi
+7. Informasi Aplikasi
+8. Keluar
+====================================================
+Pilih menu (1-8): 
+--- TAMBAH PESANAN LAUNDRY ---
+Nomor pesanan                      : Nama pelanggan                     : Berat cucian (kg)                  :   1. Reguler (Rp7000/kg)
+  2. Express (Rp11000/kg)
+Jenis layanan (1-2)                : Anggota? (y/t)                     : Layanan antar? (y/t)               : 
